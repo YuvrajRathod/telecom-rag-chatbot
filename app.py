@@ -36,7 +36,7 @@ if "pending_question" not in st.session_state:
 # ── Sidebar ──────────────────────────────────────────────────────────────────
 with st.sidebar:
     st.title("📡 Telecom Support")
-    st.caption("Powered by RAG · gpt-oss-120b on Groq")
+    st.caption("RAG Chatbot build by Yuvraj Rathod")
     st.divider()
 
     st.markdown("**Sample questions**")
